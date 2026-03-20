@@ -1,0 +1,21 @@
+{
+  "agent": {
+    "model": "anthropic/claude-sonnet-4-6",
+    "workspace": "~/.openclaw/workspace",
+    "thinkingDefault": "high",
+    "timeoutSeconds": 1800
+  },
+  "channels": {
+    "whatsapp": {
+      "dmPolicy": "allowlist",
+      "allowFrom": ["+573506194189"]
+    }
+  },
+  "session": {
+    "scope": "per-sender",
+    "resetTriggers": ["/new", "/reset"]
+  },
+  "tools": {
+    "browser": { "enabled": true }
+  }
+}
